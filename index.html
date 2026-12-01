@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desiree Joy Gumonod — Video Ad Creative</title>
+<meta name="description" content="Desiree Joy Gumonod — Video Ad Creative and VSL Editor. VSL hooks, UGC and AI avatar ads, e-commerce and AI-generated video.">
+<meta property="og:title" content="Desiree Joy Gumonod — Video Ad Creative / VSL Editor">
+<meta property="og:description" content="VSL hooks, UGC and AI avatar ads, e-commerce and AI-generated video.">
+<meta name="theme-color" content="#141016">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: confident, direct, a working editor's reel, not a sales page
+IDEA: an editing timeline: phone-shaped clips laid out on a track with timecodes
+PICTURE: a moving filmstrip of real hook frames under a huge expanded name
+COLOUR and TYPE: aubergine night, warm off-white ink, her own pink as the one accent; Archivo Expanded caption-weight display + Figtree
+LAYOUT: full-width name, filmstrip band, then work, one case study, services, process, tools, contact
+*/
+:root{
+  --bg:#141016;--panel:#1d1720;--line:#2f2733;--ink:#f4ede8;--mute:#ab9fae;
+  --pink:#f4a6cc;--lilac:#9b86b8;
+  --disp:"Archivo",system-ui,sans-serif;--body:"Figtree",system-ui,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(64px,9vw,120px) 0}
+h1,h2,h3{font-family:var(--disp);font-stretch:125%;font-weight:800;line-height:1.02;margin:0;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:20px;font-stretch:110%;font-weight:700;line-height:1.2}
+p{margin:0}
+.lede{color:var(--mute);max-width:60ch;margin-top:18px}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.logo{font-family:var(--disp);font-stretch:125%;font-weight:800;text-decoration:none;font-size:17px;white-space:nowrap}
+.logo span{color:var(--pink)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:15px}
+.links a{text-decoration:none;color:var(--mute)}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:600 15px var(--body);text-decoration:none;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.btn.solid{background:var(--pink);border-color:var(--pink);color:#1b0f16}
+.btn:hover{border-color:var(--pink)}
+nav .btn{min-height:40px;padding:0 18px}
+@media(max-width:860px){.links{display:none}nav .btn{margin-left:auto}}
+
+/* hero */
+.hero{padding-top:clamp(36px,5vw,64px)}
+.role{color:var(--pink);font-weight:600;font-size:17px}
+.name{font-size:clamp(46px,10.2vw,150px);line-height:.92;margin-top:14px;font-weight:900}
+.hero-row{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:flex-end;justify-content:space-between;margin-top:30px}
+.hero-row p{color:var(--mute);max-width:52ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+
+.strip{margin-top:clamp(40px,6vw,72px);border-block:1px solid var(--line);background:var(--panel);overflow:hidden;position:relative}
+.ticks{height:26px;border-bottom:1px solid var(--line);background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px 24px);position:relative}
+.ticks i{position:absolute;top:4px;font:500 11px var(--body);font-style:normal;color:var(--mute)}
+.track{display:flex;gap:12px;padding:16px 0 20px;width:max-content;animation:roll 70s linear infinite}
+.strip:hover .track{animation-play-state:paused}
+.clip{width:clamp(118px,13vw,172px);aspect-ratio:9/16;border-radius:12px;overflow:hidden;position:relative;background:#000;flex:none;border:0;padding:0;cursor:pointer}
+.clip img{width:100%;height:100%;object-fit:cover;opacity:.92}
+.clip:hover img{opacity:1}
+.playhead{position:absolute;top:0;bottom:0;left:30%;width:2px;background:var(--pink);z-index:2;pointer-events:none}
+.playhead::before{content:"";position:absolute;top:0;left:-6px;border:7px solid transparent;border-top:9px solid var(--pink)}
+@keyframes roll{to{transform:translateX(-50%)}}
+
+/* work */
+.head{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-end}
+.group{margin-top:clamp(44px,6vw,72px)}
+.glabel{font-family:var(--disp);font-style:italic;font-stretch:100%;font-weight:900;text-transform:uppercase;font-size:clamp(28px,3.6vw,44px);letter-spacing:-.02em;line-height:1}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,40vw),1fr));gap:clamp(14px,2.4vw,36px);margin-top:24px}
+#groups .thumb{border:6px solid #9c8f96;border-radius:20px}
+.card{border:0;padding:0;background:none;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.thumb{aspect-ratio:9/16;border-radius:14px;overflow:hidden;position:relative;background:var(--panel)}
+.thumb.wide{aspect-ratio:16/9}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.04)}
+.play{position:absolute;left:12px;bottom:12px;width:44px;height:44px;border-radius:50%;background:rgba(20,16,22,.72);backdrop-filter:blur(6px);display:grid;place-items:center}
+.play svg{width:16px;height:16px;margin-left:2px;fill:var(--ink)}
+.card:hover .play{background:var(--pink)}
+.card:hover .play svg{fill:#1b0f16}
+.card h3{font-size:16px;margin-top:12px}
+.card p{color:var(--mute);font-size:14px;margin-top:2px}
+.more{margin-top:34px;color:var(--mute);font-size:15px}
+.more a{color:var(--pink)}
+
+/* case study */
+.case{background:var(--panel);border-block:1px solid var(--line)}
+.client{display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--pink);margin-bottom:16px}
+.client::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--pink)}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.flow div{border-top:2px solid var(--line);padding-top:14px}
+.flow div:first-child{border-color:var(--pink)}
+.flow b{display:block;font-family:var(--disp);font-stretch:110%;font-size:18px;margin-bottom:4px}
+.flow p{color:var(--mute);font-size:15px}
+@media(max-width:700px){.flow{grid-template-columns:1fr}}
+
+/* wide row */
+.nda{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:20px;margin-top:28px}
+.ndacard{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:26px}
+.ndaart{width:100%;height:auto;max-height:110px;margin-bottom:22px;opacity:.9}
+.ndacard h3{font-size:22px}
+.ndacard p{color:var(--mute);font-size:15px;margin-top:6px;max-width:46ch}
+.lock{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:14px;font-weight:600;color:var(--pink)}
+.lock svg{width:14px;height:14px}
+.wide-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:20px;margin-top:28px}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:0 40px;margin-top:40px}
+.svc div{padding:22px 0;border-top:1px solid var(--line)}
+.svc p{color:var(--mute);font-size:15px;margin-top:6px;max-width:44ch}
+
+/* process */
+.steps{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s}
+.steps li{counter-increment:s;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--pink);color:#1b0f16;font:800 15px var(--disp);margin-bottom:18px}
+.steps p{color:var(--mute);font-size:15px;margin-top:6px}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* tools */
+.tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;align-items:start}
+.tg{margin-bottom:22px}
+.tg span{display:block;color:var(--mute);font-size:14px;margin-bottom:10px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills b{font-weight:500;font-size:15px;border:1px solid var(--line);border-radius:999px;padding:8px 14px;white-space:nowrap}
+@media(max-width:800px){.tools{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--pink);color:#1b0f16}
+.contact h2{font-size:clamp(36px,6vw,80px)}
+.contact .lede{color:#4a2a3c}
+.mail{font-family:var(--disp);font-stretch:110%;font-weight:700;font-size:clamp(22px,3.4vw,40px);text-decoration:none;display:inline-block;margin-top:34px;border-bottom:3px solid currentColor;overflow-wrap:anywhere}
+.crow{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px;align-items:center}
+.contact .btn{border-color:#1b0f16;color:#1b0f16}
+.contact .btn.solid{background:#1b0f16;color:var(--pink)}
+.phone{font-weight:600;margin-left:6px}
+footer{padding:28px 0;color:var(--mute);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+
+/* modal */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%}
+dialog::backdrop{background:rgba(10,7,11,.88);backdrop-filter:blur(6px)}
+.mbox{position:absolute;inset:0;display:grid;place-items:center;padding:60px 16px 24px}
+.frame{width:min(400px,92vw,calc((100vh - 120px)*.5625));aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000}
+.frame.wide{width:min(1000px,92vw);aspect-ratio:16/9}
+.frame iframe{width:100%;height:100%;border:0}
+.mcap{color:var(--ink);text-align:center;margin-top:12px;font-size:15px}
+.x{position:absolute;top:14px;right:14px;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+
+@media(prefers-reduced-motion:reduce){.track{animation:none}html{scroll-behavior:auto}.thumb img{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">Desiree<span>.</span></a>
+    <div class="links">
+      <a href="#work">Work</a><a href="#klear">Klear Labs</a><a href="#services">Services</a><a href="#process">Process</a><a href="#tools">Tools</a>
+    </div>
+    <a class="btn solid" href="#contact">Work with me</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="role">Video Ad Creative / VSL Editor</p>
+    <h1 class="name">Desiree Joy Gumonod</h1>
+    <div class="hero-row">
+      <p>I edit VSL hooks, UGC and AI avatar ads, and AI-generated video for brands running paid social. Every concept ships with hook variations ready to test, so you can scale the one that wins.</p>
+      <div class="cta">
+        <a class="btn solid" href="#work">Watch the work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </div>
+  <div class="strip" aria-label="Recent ads, select one to play">
+    <div class="ticks" id="ticks"></div>
+    <div class="playhead"></div>
+    <div class="track" id="track"></div>
+  </div>
+</header>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Selected work</h2>
+        <p class="lede">Tap any ad to play it with sound.</p>
+      </div>
+    </div>
+    <div id="groups"></div>
+
+    <div class="group" id="private">
+      <h3 class="glabel">Available on request</h3>
+      <p class="lede">I've also made ad songs and AI drama series. That work belongs to a previous company and can't be shown publicly, but I can send a private copy if you'd like to see it.</p>
+      <div class="nda">
+        <article class="ndacard">
+          <svg class="ndaart" viewBox="0 0 320 120" aria-hidden="true"><g fill="var(--pink)">
+            <rect x="8" y="50" width="8" height="20" rx="4"/><rect x="24" y="36" width="8" height="48" rx="4"/><rect x="40" y="22" width="8" height="76" rx="4"/><rect x="56" y="42" width="8" height="36" rx="4"/><rect x="72" y="14" width="8" height="92" rx="4"/><rect x="88" y="30" width="8" height="60" rx="4"/><rect x="104" y="46" width="8" height="28" rx="4"/><rect x="120" y="26" width="8" height="68" rx="4"/><rect x="136" y="10" width="8" height="100" rx="4"/><rect x="152" y="34" width="8" height="52" rx="4"/><rect x="168" y="48" width="8" height="24" rx="4"/><rect x="184" y="20" width="8" height="80" rx="4"/><rect x="200" y="38" width="8" height="44" rx="4"/><rect x="216" y="28" width="8" height="64" rx="4"/><rect x="232" y="44" width="8" height="32" rx="4"/><rect x="248" y="18" width="8" height="84" rx="4"/><rect x="264" y="40" width="8" height="40" rx="4"/><rect x="280" y="30" width="8" height="60" rx="4"/><rect x="296" y="50" width="8" height="20" rx="4"/></g></svg>
+          <h3>Ad songs</h3>
+          <p>Custom songs and jingles made for ads and cut to picture.</p>
+          <span class="lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Private, shared on request</span>
+        </article>
+        <article class="ndacard">
+          <svg class="ndaart" viewBox="0 0 320 120" aria-hidden="true"><g fill="none" stroke="var(--pink)" stroke-width="3">
+            <rect x="6" y="14" width="92" height="92" rx="10"/><rect x="114" y="14" width="92" height="92" rx="10"/><rect x="222" y="14" width="92" height="92" rx="10"/></g>
+            <g fill="var(--pink)"><path d="M42 44v32l26-16z"/><circle cx="160" cy="50" r="12"/><path d="M136 92c4-16 14-24 24-24s20 8 24 24z"/><circle cx="252" cy="50" r="12"/><circle cx="284" cy="50" r="12" opacity=".55"/><path d="M228 92c4-16 12-24 24-24s20 8 24 24z"/></g></svg>
+          <h3>AI drama</h3>
+          <p>Short AI-generated drama episodes made for social.</p>
+          <span class="lock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="7" width="11" height="7.5" rx="1.5"/><path d="M5 7V5a3 3 0 0 1 6 0v2"/></svg>Private, shared on request</span>
+        </article>
+      </div>
+      <a class="btn solid" style="margin-top:24px" href="mailto:des.gumonod@gmail.com?subject=Request%3A%20private%20samples%20(ad%20songs%20%2F%20AI%20drama)">Request private samples</a>
+    </div>
+    <p class="more">Want to see everything? <a href="https://drive.google.com/drive/folders/1Cw2jbjN3Dpnn3rATTQEKfXV9W7dwiJhk" target="_blank" rel="noopener">Open the full library on Google Drive</a>.</p>
+  </div>
+</section>
+
+<section class="band case" id="klear">
+  <div class="wrap">
+    <p class="client">Client work: Klear Labs</p>
+    <h2>One product, many ways in</h2>
+    <p class="lede">For Klear Labs I edit VSL hooks: the first few seconds that decide whether someone keeps watching. Each hook opens a different door into the same story: a tape measure, a doctor, a podcast set, a packed seminar.</p>
+    <div class="flow">
+      <div><b>Same body</b><p>One proven VSL body carries the offer and the proof.</p></div>
+      <div><b>Many hooks</b><p>Several openings, each with its own angle, character and setting.</p></div>
+      <div><b>Scale the winner</b><p>The media buyer tests them side by side and puts spend behind the best one.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="longform">
+  <div class="wrap">
+    <h2>Long-form: AI body cam</h2>
+    <p class="lede">Horizontal storytelling for YouTube, generated scene by scene with AI and cut like real footage.</p>
+    <div class="wide-grid" id="wide"></div>
+  </div>
+</section>
+
+<section class="band" id="services" style="padding-top:0">
+  <div class="wrap">
+    <h2>What I make</h2>
+    <div class="svc">
+      <div><h3>VSL and hook editing</h3><p>Video sales letters and multiple hook variations per concept, built for testing.</p></div>
+      <div><h3>UGC and AI avatar ads</h3><p>Talking-head, selfie and lifestyle ads with real creators or AI avatars.</p></div>
+      <div><h3>AI video generation</h3><p>Scenes, characters and b-roll made in Veo, Sora, Kling and Seedance, then edited to feel real.</p></div>
+      <div><h3>Ad scriptwriting</h3><p>Hooks, scripts and voiceover copy written with AI and edited for direct response.</p></div>
+      <div><h3>E-commerce creatives</h3><p>Product and fashion videos, reels and static ads, including foreign-language voiceovers.</p></div>
+      <div><h3>Ad songs and AI drama</h3><p>Original ad jingles and serialized AI drama episodes. Samples available privately on request.</p></div>
+      <div><h3>Media buying on Meta</h3><p>I also run Meta campaigns, so I build ads with the ad account in mind.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band case" id="process">
+  <div class="wrap">
+    <h2>How a concept gets made</h2>
+    <ol class="steps">
+      <li><h3>Brief and reference</h3><p>Your offer, audience and a reference ad you like.</p></li>
+      <li><h3>Script and hooks</h3><p>One body script and several hook angles.</p></li>
+      <li><h3>Generate scenes</h3><p>AI footage, avatars and b-roll, one take per beat.</p></li>
+      <li><h3>Edit and polish</h3><p>Pacing, captions, music and sound design.</p></li>
+      <li><h3>Deliver variations</h3><p>Every hook exported and ready to launch.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="tools">
+  <div class="wrap tools">
+    <div>
+      <h2>Tools I use</h2>
+      <p class="lede">Industry AI platforms for scripts and footage, and pro editors for the finish.</p>
+    </div>
+    <div>
+      <div class="tg"><span>AI video and avatars</span><div class="pills"><b>Veo</b><b>Sora</b><b>Kling</b><b>Seedance</b><b>Higgsfield</b><b>Minimax</b><b>HeyGen</b></div></div>
+      <div class="tg"><span>Scripts and ideas</span><div class="pills"><b>ChatGPT</b><b>Claude</b></div></div>
+      <div class="tg"><span>Editing and design</span><div class="pills"><b>CapCut Pro</b><b>Canva</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Need ads that test well?</h2>
+    <p class="lede">Send me your offer and a reference ad. I'll tell you which hooks I'd build first.</p>
+    <a class="mail" href="mailto:des.gumonod@gmail.com">des.gumonod@gmail.com</a>
+    <div class="crow">
+      <a class="btn solid" href="mailto:des.gumonod@gmail.com">Email me</a>
+      <button class="btn" id="copy" type="button">Copy email</button>
+      <span class="phone">Phone: <a href="tel:+639465289683">+63 946 528 9683</a></span>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>&copy; <span id="yr"></span> Desiree Joy Gumonod</span><a href="#top">Back to top</a></div>
+</footer>
+
+<dialog id="dlg" aria-label="Video player">
+  <div class="mbox" id="mbox">
+    <button class="x" id="close" aria-label="Close video">&#10005;</button>
+    <div>
+      <div class="frame" id="frame"></div>
+      <p class="mcap" id="mcap"></p>
+    </div>
+  </div>
+</dialog>
+
+<script>
+{
+// Videos live on Google Drive. To add one: share it "Anyone with the link", copy the ID from the link, add a row.
+// [Drive file ID, caption, section]. Sections show in the order of GROUPS below.
+const WORK = [
+  ["1XhQuCP7gj07cU_6-wIx4b8MZBiIwCziH","Green Skelly animation","anim"],
+  ["1CDzqwqUdFoRNSPqSCsRUnrMJeKhVCqh8","Testimonial","ugc"],
+  ["1HEmWlgLq5D-KAKl0eAjOIRElZTUxtMDV","AI avatar","ugc"],
+  ["1Yh45rix5uhevxpGw8XeM9ZKJJpByvKM5","Clinic testimonial","ugc"],
+  ["1uO-hoeSXivhZGfkmxuqBqJL8X0DbusJX","VSL hooks 3 and 4","vsl"],
+  ["1_BMMsJjXP3t1jhhlq8mrUVlpaMR3Mjoa","Doctor hook","vsl"],
+  ["1qdCWwrQI-UYm5nkxactGL6HhOXiRaHFH","Product reveal hook","vsl"],
+  ["1V7Rq_CjAy-AEKVly9gDWiiZhRp_nZBsI","Tape-measure hook","vsl"],
+  ["1WVaIKwQuJ2KD7WR6iSxqMjmTWxYecASx","Podcast set","pod"],
+  ["19BfAHRqlxe0GFgn55MJcW_vOpVO48LyN","Expert interview","pod"],
+  ["1MW9ZJEjpfwP07HyFbD1gtFRw6bKzKqG5","Seminar","ted"],
+  ["1LRowzDYm51rEAE5H9nGfW2wHPafPPl74","Audience moment","ted"]
+];
+const WIDE = [
+  ["1XkE3ECVPS9ZXKLmJAYTrV40-FdK3foVR","Body cam story, part 1"],
+  ["17p1X4NmPtNLMb_ypurnY7FXryGkGmBXD","Body cam story, part 2"],
+  ["1bn1tJC5OyLQmSY2geRZVM4F1EkpRZ7A9","Body cam story, part 3"]
+];
+const GROUPS = [["anim","Animation"],["ugc","UGC style"],["vsl","VSL"],["pod","Podcast"],["ted","TED talk"]];
+
+const thumb = (id,w) => `https://drive.google.com/thumbnail?id=${id}&sz=w${w}`;
+const esc = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const PLAY = '<span class="play"><svg viewBox="0 0 16 16"><path d="M3 1.5v13l11-6.5z"/></svg></span>';
+const card = (id,title,sub,wide) => `<button class="card" data-id="${id}" data-t="${esc(title)}"${wide?' data-w="1"':''}>
+  <div class="thumb${wide?' wide':''}"><img loading="lazy" src="${thumb(id,wide?900:500)}" alt="">${PLAY}</div>
+  <h3>${esc(title)}</h3>${sub?`<p>${esc(sub)}</p>`:''}</button>`;
+
+// hero filmstrip
+const strip = WORK;
+const clips = strip.map(([id,t])=>`<button class="clip" data-id="${id}" data-t="${esc(t)}" aria-label="Play ${esc(t)}"><img src="${thumb(id,360)}" alt="" loading="lazy"></button>`).join('');
+document.getElementById('track').innerHTML = clips + clips;
+document.getElementById('ticks').innerHTML = Array.from({length:40},(_,i)=>`<i style="left:${i*120+4}px">00:${String(i*5%60).padStart(2,'0')}</i>`).join('');
+
+// work grid + filters
+// one labeled section per ad type, in this order
+document.getElementById('groups').innerHTML = GROUPS
+  .map(([k,label])=>[label, WORK.filter(w=>w[2]===k)])
+  .filter(([,items])=>items.length)
+  .map(([label,items])=>`<div class="group"><h3 class="glabel">${label}</h3><div class="grid">${items.map(([id,t])=>card(id,t)).join('')}</div></div>`)
+  .join('');
+
+document.getElementById('wide').innerHTML = WIDE.map(([id,t])=>card(id,t,'YouTube, AI-generated',true)).join('');
+
+// player
+const dlg = document.getElementById('dlg'), frame = document.getElementById('frame');
+const open = (id,t,wide) => {
+  frame.className = 'frame' + (wide?' wide':'');
+  frame.innerHTML = `<iframe src="https://drive.google.com/file/d/${id}/preview" allow="autoplay; fullscreen" allowfullscreen title="${esc(t)}"></iframe>`;
+  document.getElementById('mcap').textContent = t;
+  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open','');
+};
+const shut = () => { frame.innerHTML=''; dlg.close ? dlg.close() : dlg.removeAttribute('open'); };
+document.addEventListener('click',e=>{
+  const c = e.target.closest('[data-id]');
+  if (c) { open(c.dataset.id, c.dataset.t, c.dataset.w==='1'); return; }
+});
+document.getElementById('close').onclick = shut;
+document.getElementById('mbox').addEventListener('click',e=>{ if(e.target.id==='mbox') shut(); });
+dlg.addEventListener('close',()=>{ frame.innerHTML=''; });
+
+document.getElementById('copy').onclick = async e => {
+  try { await navigator.clipboard.writeText('des.gumonod@gmail.com'); e.target.textContent='Email copied'; }
+  catch(_) { e.target.textContent='des.gumonod@gmail.com'; }
+};
+document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
